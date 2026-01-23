@@ -105,6 +105,8 @@ int main()
                     printf("Edition: %d\n", library[i].edition);
                 }
                 printf("-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-\n");
+                printf("Press enter to continue...");
+                getchar();
             }
 
             break;

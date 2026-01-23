@@ -1,0 +1,10 @@
+    Bibliotecas necessárias: inclua as bibliotecas stdio.h e string.h.
+     
+    Definição da struct: crie a struct Territorio com os campos mencionados.
+     
+    Declaração de vetor de structs: crie um vetor com capacidade para armazenar 5 estruturas do tipo Territorio.
+     
+    Entrada dos dados: utilize um laço for para preencher os dados dos 5 territórios.
+     
+    Exibição: percorra, após o cadastro, o vetor e exiba os dados de cada território com formatação clara.
+
