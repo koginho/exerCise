@@ -38,7 +38,8 @@ int main()
         printf("-= Welcome to War =-\n");
         printf("-= 1. Register the nations.\n");
         printf("-= 2. See all the nations.\n");
-        printf("-= 3. Exit.\n");
+        printf("-= 3.Clear the cards\n");
+        printf("-= 4. Exit.\n");
 
         printf("Chose an option: ");
         scanf("%d", &options);
@@ -103,6 +104,19 @@ int main()
             }
             break;
         case 3:
+            printf("Are you sure? this will erase all the data from the cards...\n");
+            printf("To confirm type '1'\n");
+            int opt;
+            if (opt == 1)
+            {
+                /* yes*/
+                memset(cards, 0, cards[allCards]);
+                allCards = 0;
+                printf("")
+            }
+            
+            break;
+        case 4:
             /* Leave the game */
             printf("I'll see you another time...\n");
         default:
@@ -110,7 +124,7 @@ int main()
             break;
         }
 
-    } while (options != 3);
+    } while (options != 4);
 
     return 0;
 }
